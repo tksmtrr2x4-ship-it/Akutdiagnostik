@@ -1,0 +1,6 @@
+{
+  "name": "Jill M. Hils | Clinical Acute Suite",
+  "description": "Premium Onlinediagnostik- und Therapieplattform mit Live-Anamnese, EKG-Zimmer, internetbasiertem S3-Leitlinien- und Forenabgleich (PubMed Grounding) und druckbarem DIN-A4-Entlassungsbrief im Apple-Design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
